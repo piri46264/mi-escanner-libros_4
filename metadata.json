@@ -1,0 +1,7 @@
+{
+  "name": "Remix: BookScan Pro",
+  "description": "Escanea libros físicos con tu cámara, extrae datos automáticamente con IA y exporta tu catálogo para ventas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
